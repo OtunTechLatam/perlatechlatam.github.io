@@ -222,12 +222,12 @@
     const form=node('form');form.id='wa-contact-form';
     const group=node('fieldset');const legend=node('legend','¿En qué podemos ayudarte?');group.append(legend);
     const choices=node('div',undefined,'wa-panel-choices');
-    ['Crear mi web','Automatizar procesos','ERP / CRM','Soporte'].forEach((service,i)=>{
+    ['Web y software','Automatización e integraciones','Cloud, DevOps y seguridad','Otro / necesito orientación'].forEach((service,i)=>{
       const label=node('label');const radio=node('input');radio.type='radio';radio.name='service';radio.value=service;radio.checked=i===0;
       label.append(radio,node('span',service));choices.append(label);
     });group.append(choices);
     const label=node('label','Cuéntanos tu idea (opcional)');label.htmlFor='wa-contact-message';
-    const message=node('textarea');message.id='wa-contact-message';message.rows=3;message.maxLength=1000;message.placeholder='Por ejemplo: necesito una web donde mis clientes puedan agendar.';
+    const message=node('textarea');message.id='wa-contact-message';message.rows=3;message.maxLength=1000;message.placeholder='Cuéntanos brevemente qué necesitas mejorar.';
     const next=node('button','Continuar en WhatsApp ↗','button wa-panel-send');next.type='submit';
     const note=node('p','Se abrirá WhatsApp con tu consulta preparada. Allí podrás enviarla y conversar con nosotros.','wa-panel-note');
     form.append(group,label,message,next,note);
