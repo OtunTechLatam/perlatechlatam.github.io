@@ -205,3 +205,9 @@ html[data-theme="light"] .diagnostic-panel h2{color:#10261a}
   .diagnostic-band{padding-block:54px}
   .diagnostic-panel{gap:24px}
 }
+
+
+/* Portada simplificada: cuatro líneas de servicio y jerarquía comercial */
+.conversion-services .service-card{min-height:238px}
+.conversion-services .service-card p{max-width:34ch}
+@media(max-width:720px){.conversion-services .service-card{min-height:0}}
